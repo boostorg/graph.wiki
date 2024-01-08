@@ -15,7 +15,7 @@ Examples of good documentation that we might copy/steal and how they fix the ide
 
 * etc...
 
-# Make Landing Page more obvious for newcomers
+# Make the Landing Page more friendly
 
 ## Existing limitations
 
