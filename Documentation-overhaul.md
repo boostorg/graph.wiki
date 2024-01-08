@@ -96,6 +96,13 @@ Possible reasons:
 template<class VertexProperties=no_property, class EdgeProperties=no_property, class OutEdgeList=vecS, VertexList=vecS, Directed=directedS, GraphProperties= no_property, EdgeList=listS>
 make_swiss_army_knife_graph()
 ```
+So the example code becomes simply:
+```
+auto graph1 = make_swiss_army_knife_graph<>();
+using vertex_info = std::string;
+using edge_info = bool ;
+auto graph2 = make_swiss_army_knife_graph<vertex_info, edge_info>()
+```
 2. To simplify the _Chosing graph type_ page, why not simply draw a Decision Tree for each template parameter type? Defaulted types like `OutEdgeList=vecS` could be shown as green boxes at the end of the tree.
 3. I personally had to write this to remain clear on the choices I made, maybe do the same in the documentation examples?
 ```cpp
