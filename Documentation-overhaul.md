@@ -50,7 +50,7 @@ Most of these sections sound like the BGL trying to justify itself: but users ju
          - Important current topic (?)
          - [e.g. mp-units home](https://mpusz.github.io/mp-units/latest/)
 
-# Better navigation of most simple features
+# Better navigation simple features
 
 ## Existing limitations
 
