@@ -97,7 +97,7 @@ template<class VertexProperties=no_property, class EdgeProperties=no_property, c
 make_swiss_army_knife_graph()
 ```
 So the example code becomes simply:
-```
+```cpp
 auto graph1 = make_swiss_army_knife_graph<>();
 
 using vertex_info = std::string;
