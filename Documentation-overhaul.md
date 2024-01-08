@@ -75,4 +75,4 @@ This stems from several reasons:
         - add vertices properties
         - add edges properties 
      - Do NOT split example codes, this makes copy pasting nasty: for newcomers it is better to have some repetition than having them scroll to find the missing parts of the code that would make their example compile ...
-     - Make all these examples easily discoverable by summarizing them in a ToC and the beginning of the page
+     - Make all these examples easily discoverable by summarizing them in a page-ToC at the top
