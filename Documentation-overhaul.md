@@ -31,6 +31,7 @@ A newcomer who wants to simply build their first graph has to:
     5. Publications
     6. Acknowledgements
     7. A Quick Tour of the Boost Graph Library -> here an example of adjacency list
+
 Most of these sections sound like the BGL trying to justify itself: but users just want to be shown how to use it.
 
 ## Possible solutions
