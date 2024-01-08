@@ -17,7 +17,7 @@ Examples of good documentation that we might copy/steal and how they fix the ide
 
 # Make Landing Page more obvious for newcomers
 
-Problem with existing documentation:
+## Problem with existing documentation:
 
 [Newcomers struggle to build a simple graph](https://stackoverflow.com/q/8812466/10360134)
 
@@ -33,7 +33,7 @@ A newcomer who wants to simply build their first graph has to:
     7. A Quick Tour of the Boost Graph Library -> here an example of adjacency list
 Most of these sections sound like the BGL trying to justify itself: but users just want to be shown how to use it.
 
-Possible solution:
+## Possible solution:
 1. Make the ToC the first page users land on
 2. Just below the ToC put a showcase code example meant to clearly show from the start how clear the BGL syntax can be, e.g.: build a graph, print vertices and edges, and run a DFS.
 3. Merge the _History/List of Users/Publications/Acknowledgements_ into a single page _About_ and move it toward the end of the ToC
