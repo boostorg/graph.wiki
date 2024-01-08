@@ -86,8 +86,8 @@ This stems from several reasons:
 Possible reasons:
 
 1. Template parameters overhead: Newcomers will often want to play with `VertexProperty` and `EdgeProperty` first, and later think about graph optimized representation. But the order of the template parameters force them to think first about `OutEdgeList, VertexList, Directed`. 
-2. The page _Chosing graph type_ is very noisy, lengthy, technical, discouraging newcomers.
-3. The same page presents template parameter choices in a different order (VertexList first) than the implementation (OutEdgeList first)
+2. The page _Chosing graph type_ is very noisy, lengthy, technical, discouraging newcomers to actually make these choices.
+3. The same page presents template parameter choices in a different order (VertexList first) than the implementation (OutEdgeList first), what confused me further.
 
 ## Possible solution
 
