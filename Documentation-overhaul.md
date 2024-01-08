@@ -137,3 +137,34 @@ graph TD;
         using directed_type = boost::bidirectionalS;
     };
 ```
+
+# Discoverability of free functions
+
+## Existing limitations
+
+[Users struggle to discover free functions callable of their graph type](https://www.reddit.com/r/cpp/comments/vyt4t5/comment/ig47q0x/?utm_source=share&utm_medium=web2x&context=3)
+
+## Possible solutions
+
+1. More examples: while waiting for tooling/Intellisense to catch up, it may be worth putting together examples that actually invoke the related functions. If an example exists for a Bidirected Graph, it should document its valid expressions: Doxygen (?) would make the function  clickable, redirecting to its documentation.
+2. In [Graph Concepts page](the https://www.boost.org/doc/libs/1_82_0/libs/graph/doc/graph_concepts.html), replace the old Illustration 1 with a clickable Mermaid graph redirecting towards the concept interface.
+3. Graph Concepts documents the requirements of algorithms. Most often, new users just want to know what functions can be invoked on their type of graph. This is made cumbersome by the fact they have to wait section 18 (!!!) to discover the interface of the graph classes.
+    1. Move section 18 much closer to the top of the ToC, somewhere between Quick Tour and Examples.
+    2. Section 9.2 (Using adjacency List) is redundant with section 18.1 and confuses discoverability.
+    3. Make explicit references to the interface documentation: any mention to `adjacency_list` should link to its interface documentation. This includes references in the mermaid graphs so that users could e.g. check what interface they get while selecting their graph type in the decision graph.
+    4. Compared to [cppreference](https://en.cppreference.com/w/cpp/container/vector) the interface listing is much less dense: this decreases the amount of information one navigate on a single glance, requires more scrolling, and hinders discoverability
+        1. decrease font size and table spacing
+        2. highlight function names with a different color than their doc string
+        3. Put both function and doc string on the same line, as cppreference does
+
+# Bundled, Internal, External Properties Confusion
+
+## Existing limitations
+
+[New users struggle to understand the difference between Bundled vs External Properties](https://www.reddit.com/r/cpp/comments/vyt4t5/comment/j1c1734/?utm_source=share&utm_medium=web2x&context=3)
+
+## Possible solutions 
+
+If bundled properties are the best or easiest way to go for newcomers, then the documentation should present it as the only way to go, and make it easy for newcomers to leverage them through clear and self-contained examples. 
+
+If edge-cases and performance justify the use of external properties, then it should be part of a _Optimization and Performance_ section, _Properties management_ subsection.
