@@ -68,7 +68,7 @@ This stems from several reasons:
 2. Simple features seem to be listed in the _A Quick Tour of the Boost Graph Library_ page, but it could be made easier to navigate:
     - remove the illustration comparing with STL (noise)
     - remove most of the text (noise): for example _"First we can access all of the vertices in the graph using the vertices() function of the VertexListGraph interface. This function returns a std::pair of vertex iterators (the first iterator points to the "beginning" of the vertices and the second iterator points "past the end")"_: this is just noise.
-    - Add __self-contained__ examples for each purpose a user may have in mind:
+    - Add __self-contained__ examples for each purpose a new user may have in mind:
         - build a graph
         - add edges
         - in_edges vs out_edges
