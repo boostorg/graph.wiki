@@ -36,10 +36,10 @@ Most of these sections sound like the BGL trying to justify itself: but users ju
 
 ## Possible solutions
 1. Make the ToC the first page users land on
-2. Just below the ToC put a showcase code example meant to clearly show from the start how clear the BGL syntax can be, e.g.: build a graph, print vertices and edges, and run a DFS.
+2. Just below the ToC display an example to showcase how concise the BGL syntax can be, e.g.: build a graph, print vertices and edges, and run a DFS.
 3. Merge the _History/List of Users/Publications/Acknowledgements_ into a single page _About_ and move it toward the end of the ToC
-4. Update the _Introduction to the BGL_ section that is too long and noisy: 
-    - to make it less like self-justification (noise)
+4. Update the _Introduction to the BGL_ section, that it is too long and noisy: 
+    - make it less like self-justification (noise)
     - remove the analogy to the STL (noise: in 2023 we know what iterators are)
     - Make it very minimal, with only most important information:
          - 1 sentence description
