@@ -76,3 +76,48 @@ This stems from several reasons:
         - add edges properties 
      - Do NOT split example codes, this makes copy pasting nasty: for newcomers it is better to have some repetition than having them scroll to find the missing parts of the code that would make their example compile ...
      - Make all these examples easily discoverable by summarizing them in a page-ToC at the top
+
+# Explain Graph Representations and their template parameters better
+
+## Existing limitations
+
+[Newcomers struggle instantiating simple adjacency lists](https://stackoverflow.com/q/608329/10360134)
+
+Possible reasons:
+
+1. Template parameters overhead: Newcomers will often want to play with `VertexProperty` and `EdgeProperty` first, and later think about graph optimized representation. But the order of the template parameters force them to think first about `OutEdgeList, VertexList, Directed`. 
+2. The page _Chosing graph type_ is very noisy, lengthy, technical, discouraging newcomers.
+3. The same page presents template parameter choices in a different order (VertexList first) than the implementation (OutEdgeList first)
+
+## Possible solution
+
+1. Implement a helper function with defaulted template arguments in the "user-friendly-order": 
+```cpp
+template<class VertexProperties=no_property, class EdgeProperties=no_property, class OutEdgeList=vecS, VertexList=vecS, Directed=directedS, GraphProperties= no_property, EdgeList=listS>
+make_swiss_army_knife_graph()
+```
+2. To simplify the _Chosing graph type_ page, why not simply draw a Decision Tree for each template parameter type? Defaulted types like `OutEdgeList=vecS` could be shown as green boxes at the end of the tree.
+3. I personally had to write this to remain clear on the choices I made, maybe do the same in the documentation examples?
+```cpp
+    ///
+    /// @brief Defines the desired graph properties and constraints for a coalescent tree
+    ///
+    struct tree_traits
+    {
+        /// @brief Trees are sparse graph in nature, adjacency_matrix would not be justified here
+        template <class... Types>
+        using model = boost::adjacency_list<Types...>;
+
+        /// @brief We want to enforce avoiding multi-graphs (edges with same end nodes)
+        using out_edge_list_type = boost::setS;
+
+        /// @brief We don't allow for inserting vertices except at the end and we don't remove vertices.
+        ///        This means that neither reallocation cost nor stability are reasons for preferring listS to vecS.
+        using vertex_list_type = boost::vecS;
+
+        /// @brief Coalescent trees are directed acyclic graphs but we need bidirectionality for in-edges access
+        /// @remark Bidirectionality trades off storage/insertion overhead for the ability to get in-edges
+        ///         and in-degree without having to enumerate all vertices or edges
+        using directed_type = boost::bidirectionalS;
+    };
+```
