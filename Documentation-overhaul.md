@@ -104,7 +104,15 @@ using vertex_info = std::string;
 using edge_info = bool;
 auto graph2 = make_swiss_army_knife_graph<vertex_info, edge_info>();
 ```
-2. To simplify the _Chosing graph type_ page, why not simply draw a Decision Tree for each template parameter type? Defaulted types like `OutEdgeList=vecS` could be shown as green boxes at the end of the tree.
+2. To simplify the _Chosing graph type_ page, why not simply draw a Decision Tree for each template parameter type? Defaulted types like `OutEdgeList=vecS` could be shown as green boxes at the end of the tree. Mermaid could make this easy and git-abled:
+```mermaid
+graph TD;
+    A[OutEdgeList]-->B{Avoid multigraphs?};
+    A-- No -->C[vecS];
+    A-- Yes-->D[setS];
+    classDef green fill:#9f6,stroke:#333,stroke-width:2px;
+    class C green;
+```
 3. I personally had to write this to remain clear on the choices I made, maybe do the same in the documentation examples?
 ```cpp
     ///
