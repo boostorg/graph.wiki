@@ -65,7 +65,7 @@ This stems from several reasons:
 ## Possible solution
 
 1. Make a permanent link to the top-level ToC (homepage) __on every documentation page__
-2. Simple features seem to be listed in the _A Quick Tour of the Boost Graph Library_ page, but it has to be made easier to navigate:
+2. Simple features seem to be listed in the _A Quick Tour of the Boost Graph Library_ page, but it could be made easier to navigate:
     - remove the illustration comparing with STL (noise)
     - remove most of the text (noise): for example _"First we can access all of the vertices in the graph using the vertices() function of the VertexListGraph interface. This function returns a std::pair of vertex iterators (the first iterator points to the "beginning" of the vertices and the second iterator points "past the end")"_: this is just noise.
     - Add __self-contained__ examples for each purpose a user may have in mind:
@@ -74,5 +74,5 @@ This stems from several reasons:
         - in_edges vs out_edges
         - add vertices properties
         - add edges properties 
-     - Do NOT split example codes, this makes copy pasting nasty: for newcomers it is better to have some repetion than having them scroll to find the missing parts of the code that would make their example compile ...
+     - Do NOT split example codes, this makes copy pasting nasty: for newcomers it is better to have some repetition than having them scroll to find the missing parts of the code that would make their example compile ...
      - Make all these examples easily discoverable by summarizing them in a ToC and the beginning of the page
