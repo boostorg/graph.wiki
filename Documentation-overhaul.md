@@ -108,8 +108,8 @@ auto graph2 = make_swiss_army_knife_graph<vertex_info, edge_info>();
 ```mermaid
 graph TD;
     A[OutEdgeList]-->B{Avoid multigraphs?};
-    A-- No -->C[vecS];
-    A-- Yes-->D[setS];
+    B-- No -->C[vecS];
+    B-- Yes-->D[setS];
     classDef green fill:#9f6,stroke:#333,stroke-width:2px;
     class C green;
 ```
