@@ -20,6 +20,7 @@ Examples of good documentation that we might copy/steal and how they fix the ide
 ## Existing limitations
 
 [Newcomers struggle to build a simple graph](https://stackoverflow.com/q/8812466/10360134)
+[Newcomers struggle finding simple examples](https://stackoverflow.com/q/74680998/10360134)
 
 A newcomer who wants to simply build their first graph has to:
 1. find the Table of Content link hidden in the doc landing page
